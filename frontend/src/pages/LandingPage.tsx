@@ -56,7 +56,7 @@ export default function LandingPage() {
               </Button>
               <Button 
                 variant="outline"
-                onClick={() => window.open('https://github.com/Maanav-1/JournalApp-SpringBoot', '_blank')}
+                onClick={() => window.open('https://github.com/Maanav-1/journal-app', '_blank')}
                 className="w-full sm:w-auto h-14 px-10 rounded-full text-lg font-bold border-2 border-zinc-100"
               >
                 <Github className="mr-2" size={20} /> Star on GitHub
