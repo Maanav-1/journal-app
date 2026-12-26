@@ -1,0 +1,40 @@
+# --- Secrets & Config (CRITICAL) ---
+.env
+.env.local
+
+# --- Java / Maven ---
+target/
+!.mvn/wrapper/maven-wrapper.jar
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# --- Node / React / Vite ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+
+# --- Docker ---
+# Ignore local logs, but keep the Dockerfile
+.dockerignore
+docker-compose.override.yml
+
+# --- IntelliJ IDEA ---
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# --- VS Code ---
+.vscode/
+.history/
+*.code-workspace
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
