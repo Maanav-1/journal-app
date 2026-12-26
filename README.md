@@ -19,7 +19,7 @@ A journaling app that reads the mood of each entry with Gemini and shows how it 
 | [`frontend`](frontend) | React, TypeScript, Vite, Tailwind CSS | Vercel |
 | [`backend`](backend) | Spring Boot 3, MongoDB, Redis, Gemini | Render (Docker) |
 
-Each host builds only its own folder, set as the **Root Directory** in its settings. Pushing to `main` deploys both.
+Each host builds only its own folder, which is set as the **Root Directory** in its settings. Pushing to `main` deploys both.
 
 ## Run it
 
