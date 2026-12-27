@@ -4,6 +4,10 @@ A journaling app that reads the mood of each entry with Gemini and shows how it 
 
 **Live:** https://journal-maanav.vercel.app. The backend sleeps when nobody is using it, so the first login can take a few minutes.
 
+![The dashboard, with a mood board and journal entries labelled positive, negative or neutral](docs/dashboard.png)
+
+*The dashboard, shown with sample entries.*
+
 ## What it does
 
 - Sign up with a username and password, or with GitHub
@@ -11,6 +15,13 @@ A journaling app that reads the mood of each entry with Gemini and shows how it 
 - Label each entry positive, negative or neutral, and sum them up on a mood board
 - Email a weekly mood summary
 - Give admins a page to manage users and roles
+
+## How it works
+
+- **Mood:** when an entry is saved, the backend asks Gemini for one word (positive, negative or neutral) and stores it with the entry. If Gemini fails, the entry is still saved and marked unknown.
+- **Weekly email:** a scheduled job runs every Sunday at midnight and counts the week's moods for users who turned it on.
+- **Rate limiting:** login allows 5 attempts per IP address every 15 minutes, counted in Redis by a custom `@RateLimit` annotation ([`RateLimitAspect.java`](backend/src/main/java/com/chellanim/journalApp/aspect/RateLimitAspect.java)).
+- **Sign-in:** JWT, with a username and password or GitHub OAuth2.
 
 ## Structure
 
