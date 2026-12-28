@@ -14,7 +14,7 @@
 
 ##  Tech Stack
 
-* **Framework**: React 18 with TypeScript
+* **Framework**: React 19 with TypeScript
 * **Build Tool**: Vite
 * **Styling**: Tailwind CSS
 * **State Management**: Zustand (with persistence)
@@ -27,7 +27,7 @@
 
 Before running the application, ensure you have the following installed:
 
-* [Node.js](https://nodejs.org/) (v18 or higher recommended)
+* [Node.js](https://nodejs.org/) (20.19+ or 22.12+)
 * [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
 
 ## ⚙️ Installation & Setup
